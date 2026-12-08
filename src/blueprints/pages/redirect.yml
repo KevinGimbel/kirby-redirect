@@ -10,9 +10,6 @@ create:
   fields:
     - redirect_target
 
-sections:
-  main_fields:
-    type: fields
-    fields:
-      redirect_target:
-        type: text
+fields:
+  redirect_target:
+    type: text

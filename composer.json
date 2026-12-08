@@ -3,7 +3,7 @@
   "description": "Create redirect links as pages from the Kirby panel",
   "license": "MIT",
   "type": "kirby-plugin",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "authors": [
     {
       "name": "Kevin Gimbel",
@@ -15,7 +15,7 @@
   },
   "extra": {
     "kirby": {
-      "compatible": "^5.0"
+      "compatible": "^6.0"
     }
   }
 }
